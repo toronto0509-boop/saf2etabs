@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this converter in academic work, please cite it using the metadata below."
+title: "saf2etabs: Archicad SAF to ETABS structural model converter"
+version: 0.4.0
+type: software
+license: MIT
+repository-code: "https://github.com/toronto0509-boop/saf2etabs"
+authors:
+  - given-names: "Agostinho de Fatima"
+    family-names: "Braimo"
+    email: "agostinhobraimo9@gmail.com"
+keywords:
+  - ETABS
+  - SAF
+  - Archicad
+  - BIM interoperability
+  - structural analysis

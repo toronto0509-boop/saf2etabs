@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saf2etabs"
+version = "0.4.0"
+description = "Archicad SAF (.xlsx) to ETABS 22 structural model converter via the CSI OAPI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Agostinho de Fatima Braimo", email = "agostinhobraimo9@gmail.com" }]
+keywords = ["etabs", "saf", "archicad", "ifc", "structural", "csi", "bim"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: Microsoft :: Windows",
+  "Topic :: Scientific/Engineering",
+  "Intended Audience :: Engineering",
+  "Development Status :: 4 - Beta",
+]
+
+dependencies = [
+  "comtypes>=1.2",
+  "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "build", "pyinstaller>=6"]
+
+[project.scripts]
+saf2etabs = "etabs_converter.main:main"
+saf2etabs-gui = "etabs_converter.gui:main"
+
+[tool.setuptools]
+packages = ["etabs_converter"]
+
+[project.urls]
+Repository = "https://github.com/toronto0509-boop/saf2etabs"
+
+[tool.setuptools.package-data]
+etabs_converter = ["data/*.EDB", "data/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
